@@ -81,6 +81,7 @@ BarWidget {
     opacity: root.showBarIcon ? 1 : 0
     anchors.fill: parent
     bar: root.bar
+    foreground: root.bar && root.bar.visualTokens && root.bar.visualTokens.seal !== undefined ? root.bar.visualTokens.seal : (root.bar ? root.bar.urgent : Commons.Color.urgent)
     text: root.monitorCount > 1 ? "󰍺" : "󰍹"
     labelVisible: false
     fontSize: Style.bar.iconFont
